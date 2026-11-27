@@ -1,0 +1,74 @@
+F:\C sharp code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+F:\C sharp code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+F:\C sharp code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+F:\C sharp code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+F:\C sharp code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+F:\C sharp code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+F:\C sharp code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+F:\C sharp code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+F:\C sharp code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+F:\C sharp code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+F:\C sharp code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
+F:\C sharp code\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+F:\C sharp code\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+F:\C sharp code\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+F:\C sharp code\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+F:\C sharp code\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
+F:\C sharp code\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.ClerkFirstPage.resources
+F:\C sharp code\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+F:\C sharp code\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+F:\C sharp code\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+F:\C sharp code\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+F:\C sharp code\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+F:\C sharp code\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+F:\C sharp code\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+F:\C sharp code\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+F:\C sharp code\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+F:\C sharp code\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+F:\C sharp code\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
+F:\C sharp code\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.ClerkFirstPage.resources
+F:\C sharp code\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+F:\C sharp code\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+F:\C sharp code\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+F:\C sharp code\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+F:\C sharp code\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+F:\C sharp code\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+F:\C sharp code\new demo\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+F:\C sharp code\new demo\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+F:\C sharp code\new demo\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+F:\C sharp code\new demo\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+F:\C sharp code\new demo\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
+F:\C sharp code\new demo\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.BillingForm.resources
+F:\C sharp code\new demo\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.ClerkFirstPage.resources
+F:\C sharp code\new demo\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+F:\C sharp code\new demo\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+F:\C sharp code\new demo\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+F:\C sharp code\new demo\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+F:\C sharp code\new demo\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+F:\C sharp code\new demo\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+F:\C sharp code\new demo\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.DoctorIssueForm.resources
+F:\C sharp code\new demo\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.DoctorIssueRecordForm.resources
+F:\C sharp code\new demo\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.NurseIssueRecordForm.resources
+F:\C sharp code\new demo\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.NurseIsuueForm.resources
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.BillingForm.resources
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.ClerkFirstPage.resources
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Dashboard.resources
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.DoctorIssueForm.resources
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.DoctorIssueRecordForm.resources
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.formDashboard.resources
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.formReport1.resources
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.formSettings.resources
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.NurseIssueRecordForm.resources
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.NurseIsuueForm.resources
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\RoundCorner.RoundedCorner.resources
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\MDZIDANISLAM\Downloads\new demo 4\Demo23(2)\Demo23(2)\Demo2\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
